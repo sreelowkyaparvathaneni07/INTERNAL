@@ -1,19 +1,19 @@
 # STUDENT PORTFOLIO
 
-##ABOUT
+## ABOUT
 I am learning python, web development, git and technical documentation.
 
 
-##PROJECTS
+## PROJECTS
 -**Python calculator:**A command-line calculator
 -**Responsive Web Page:**An HTML and CSS practice project.
 
 
-##How to Run
+## How to Run
 '''bash
 python calculator.py
 '''
 
 
-##Contact
+## Contact
 phno:9999888877
